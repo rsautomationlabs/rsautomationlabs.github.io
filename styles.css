@@ -1,0 +1,80 @@
+:root {
+  --ink: #1b2430;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --bg: #f7f7f5;
+  --card: #ffffff;
+  --accent: #1d4e4a;
+  --link: #14532d;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+}
+header, footer {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+header {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+}
+header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 1.25rem;
+}
+.brand {
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.brand span { color: var(--accent); }
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 0.9rem;
+  font-size: 0.9rem;
+}
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
+p, li { color: var(--ink); }
+.meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.92rem; margin: 0 0 1.5rem; }
+ul { padding-left: 1.2rem; }
+li { margin: 0.3rem 0; }
+a { color: var(--link); }
+.lede { font-size: 1.05rem; }
+.cards { display: grid; gap: 0.75rem; margin: 1.5rem 0; }
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+  color: inherit;
+}
+.card:hover { border-color: var(--accent); }
+.card strong { display: block; color: var(--accent); margin-bottom: 0.2rem; }
+.card span { color: var(--muted); font-size: 0.95rem; }
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 1rem 0 2rem;
+}
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em; }
